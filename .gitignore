@@ -1,0 +1,8 @@
+# Personal files
+내 여친.jpg
+
+# Uploaded files
+data/
+
+# PHP config (contains sensitive info)
+php.ini
